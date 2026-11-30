@@ -308,7 +308,16 @@
                         </div>
                     </div>
 
-                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n%20de%20Mishell%20Abigail%20Toledo%20Flores&dates=20261212/20261213&details=Acto%20de%20Graduaci%C3%B3n%20%C2%B7%20Promoci%C3%B3n%202026%20%C2%B7%206%C2%B0%20%22B%22%20%C2%B7%20Colegio%20Gabriel%20Ren%C3%A9%20Moreno%20Fe%20y%20Alegr%C3%ADa"
+                    <div class="relative mb-10" style="margin-top:-0.5rem">
+                        <span class="inline-flex items-center gap-3 px-6 py-2 rounded-full border border-gold-400/40 bg-navy-950/50">
+                            <svg class="w-5 h-5 text-gold-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>
+                            <span class="text-[10px] sm:text-xs uppercase tracking-[0.3em] text-slate-300">Horas</span>
+                            <span class="font-display text-2xl sm:text-4xl font-bold gold-text tabular-nums leading-none">09:00</span>
+                            <span class="font-display text-xs sm:text-sm tracking-[0.2em] text-gold-200">A.M.</span>
+                        </span>
+                    </div>
+
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n%20de%20Mishell%20Abigail%20Toledo%20Flores&dates=20261212T090000/20261212T120000&ctz=America/La_Paz&details=Acto%20de%20Graduaci%C3%B3n%20%C2%B7%20Promoci%C3%B3n%202026%20%C2%B7%206%C2%B0%20%22B%22%20%C2%B7%20Colegio%20Gabriel%20Ren%C3%A9%20Moreno%20Fe%20y%20Alegr%C3%ADa"
                        target="_blank" rel="noopener"
                        class="relative inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gold-400 hover:bg-gold-300 text-navy-950 text-xs font-semibold uppercase tracking-widest transition-colors shadow-lg shadow-gold-500/20">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
@@ -717,7 +726,7 @@
     <script>
         /* Cuenta regresiva al 12 de diciembre de 2026 (hora Bolivia) */
         (function () {
-            var target = new Date('2026-12-12T15:00:00-04:00').getTime();
+            var target = new Date('2026-12-12T09:00:00-04:00').getTime();
             var ids = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'];
             var els = ids.map(function (id) { return document.getElementById(id); });
             function pad(n) { return String(n).padStart(2, '0'); }
